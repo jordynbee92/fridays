@@ -1,19 +1,18 @@
 """Fill art.json with a cover address and a background color for each release.
 
-Run from the app folder after releases.json changes:  python3 tools/get_art.py
+Run from the app folder after releases.json or shows.json changes:  python3 tools/get_art.py [artist-ids.tsv]
 Needs Pillow, and access to open.spotify.com and i.scdn.co.
-Artist photos (for upcoming albums and shows) need the artist's Spotify ID in ARTISTS.
+Artist photos (for upcoming albums and shows) need the artist's Spotify ID, from the
+optional file (one "ID<tab>name" per line). Artists already in art.json are kept.
 """
 import colorsys, io, json, sys, time, urllib.parse, urllib.request
 from PIL import Image
 
-ARTISTS = {
-    "Teddy Swims": "33qOK5uJ8AR2xuQQAhHump",
-    "CHINCHILLA": "7iNrvS80wnHDGVxw3qNRiI",
-    "Martin Garrix": "60d24wfXkVzDSfLS6hyCjZ",
-    "Bullet For My Valentine": "7iWiAD5LLKyiox2grgfmUT",
-    "Trey Songz": "2iojnBLj0qIMiKPvVhLnsH",
-}
+ARTISTS = {}
+if len(sys.argv) > 1:
+    for line in open(sys.argv[1], encoding="utf-8"):
+        id, _, name = line.rstrip("\n").partition("\t")
+        if name: ARTISTS.setdefault(name.split("\t")[0], id)
 
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
@@ -48,9 +47,13 @@ for r in data["releases"]:
         art["releases"][r["id"]] = {"img": img, "color": color(img)}
         time.sleep(0.2)
     except Exception as e: failed.append(f"{r['t']}: {e}")
-for name, id in ARTISTS.items():
+wanted = [u["a"] for u in data.get("upcoming", [])]
+try: wanted += [name for s in json.load(open("shows.json"))["shows"] for name in s["a"]]
+except FileNotFoundError: pass
+for name in dict.fromkeys(wanted):
     if name in art["artists"]: continue
-    try: art["artists"][name] = image_url("artist", id)
+    if name not in ARTISTS: failed.append(f"{name}: no Spotify ID"); continue
+    try: art["artists"][name] = image_url("artist", ARTISTS[name])
     except Exception as e: failed.append(f"{name}: {e}")
 json.dump(art, open("art.json", "w"), indent=1)
 print(len(art["releases"]), "covers,", len(art["artists"]), "artists"); print("\n".join(failed))
