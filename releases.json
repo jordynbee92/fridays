@@ -637,6 +637,14 @@
 ],
 "upcoming": [
 {
+"a": "Two Feet",
+"t": "2026. July-November",
+"k": "Album",
+"d": "2026-12-25",
+"src": "Spotify",
+"url": "https://open.spotify.com/album/1gjfZhLOZF74Of4W8QavqE"
+},
+{
 "a": "Teddy Swims",
 "t": "UGLY",
 "k": "Album",
@@ -667,6 +675,14 @@
 "d": "2027-03-19",
 "src": "Consequence",
 "url": "https://consequence.net/upcoming-releases/"
+},
+{
+"a": "IDER",
+"t": "Looking Gorgeous, Expecting Everything",
+"k": "Album",
+"d": "2027-04-02",
+"src": "Spotify",
+"url": "https://open.spotify.com/album/1lNM87y8DbaEOtbeokhAxh"
 }
 ],
 "leavesOut": "remixes, alternate versions, live recordings, anniversary editions, holiday music, soundtrack and game songs, and re-releases with an added feature"
