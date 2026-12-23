@@ -52,7 +52,7 @@ svg{width:24px;height:24px;fill:currentColor;display:block}
 #sort{color:var(--soft);padding:8px 0 8px 12px;font-size:15px}
 #sort:hover{color:#fff}
 .chips{display:flex;gap:8px;padding:6px 16px 10px;position:sticky;top:0;background:var(--panel);z-index:2}
-.chips button{height:34px;padding:0 13px;border-radius:17px;background:var(--hover);font-size:15px}
+.chips button{flex:none;height:34px;padding:0 13px;border-radius:17px;background:var(--hover);font-size:15px}
 .chips button:hover{background:#383838}
 .chips button[aria-pressed=true]{background:#fff;color:#000}
 #rows{padding:0 8px 12px}
@@ -153,6 +153,7 @@ body:not(:has(.now:not([hidden]))) main{margin-right:calc(var(--gap)*-1)}
 @media (max-width:1180px){
   main{margin-right:calc(var(--gap)*-1)}
   body{grid-template-columns:280px minmax(0,1fr) auto}.bar{grid-template-columns:280px minmax(0,1fr)}
+  .chips{gap:6px;padding-inline:14px}.chips button{padding:0 10px}
   .now{position:fixed;right:8px;top:64px;bottom:8px;z-index:5;box-shadow:0 0 40px #000}
   body:has(.player:not([hidden])) .now{bottom:84px}
 }
@@ -162,7 +163,7 @@ body:not(:has(.now:not([hidden]))) main{margin-right:calc(var(--gap)*-1)}
   .bar{grid-template-columns:auto minmax(0,1fr);gap:12px;padding:0 16px 0 12px}
   .brand{padding:0}.brand span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
   .search{height:44px}
-  .panel{border-radius:0}
+  .panel{border-radius:0}.chips{gap:8px;padding-inline:16px}.chips button{padding:0 14px}
   .list{grid-area:main;display:none}
   [data-view=list] .list{display:block}[data-view=list] main{display:none}
   .tiles{grid-template-columns:1fr 1fr}.tile .cover{width:56px}.tile .play:not(.on){display:none}
