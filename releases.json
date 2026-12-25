@@ -1,5 +1,5 @@
 {
-"checked": "2026-12-24",
+"checked": "2026-12-25",
 "following": 468,
 "missed": [
 "simple.",
@@ -8,6 +8,36 @@
 ],
 "releases": [
 {
+"id": "1mw1f9aeCUbUvjhTOM17H9",
+"t": "LEANING ON MYSELF (124 BPM)",
+"k": "Single",
+"n": 1,
+"d": "2026-12-25",
+"a": [
+"BabyJake"
+]
+},
+{
+"id": "4SYJwmqAi3RP4714RIT4rH",
+"t": "AK47",
+"k": "Single",
+"n": 1,
+"d": "2026-12-25",
+"a": [
+"Meek Mill"
+]
+},
+{
+"id": "1gjfZhLOZF74Of4W8QavqE",
+"t": "2026. July-November",
+"k": "Album",
+"n": 10,
+"d": "2026-12-25",
+"a": [
+"Two Feet"
+]
+},
+{
 "id": "4GpCWUYCFhE8ZelUvMsCob",
 "t": "A Thousand Miles",
 "k": "Single",
@@ -15,6 +45,39 @@
 "d": "2026-12-23",
 "a": [
 "The Paradox"
+]
+},
+{
+"id": "5gx5LNUTfAw24zHFV0tqjx",
+"t": "Jenny x Housewife",
+"k": "EP",
+"n": 3,
+"d": "2026-12-23",
+"a": [
+"klyron",
+"skyemane",
+"nimphia"
+]
+},
+{
+"id": "4H3a8F1IpyTQZzIKOUyWjC",
+"t": "Pocketful of Sunshine x Night, Blooming Jasmine",
+"k": "EP",
+"n": 3,
+"d": "2026-12-23",
+"a": [
+"skyemane",
+"nimphia"
+]
+},
+{
+"id": "0wAkuND1gazTh0n8W4hp14",
+"t": "Follow Me (Zoey 101) x Motivation",
+"k": "EP",
+"n": 3,
+"d": "2026-12-23",
+"a": [
+"nimphia"
 ]
 },
 {
@@ -621,17 +684,6 @@
 "d": "2026-11-25",
 "a": [
 "Mallrat"
-]
-},
-{
-"id": "5DCEcXUjlSt1NyQdZOxNgL",
-"t": "Murder on My Mind x Pumped Up Kicks",
-"k": "EP",
-"n": 3,
-"d": "2026-11-23",
-"a": [
-"klyron",
-"skyemane"
 ]
 }
 ],

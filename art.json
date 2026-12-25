@@ -1,8 +1,32 @@
 {
  "releases": {
+  "1mw1f9aeCUbUvjhTOM17H9": {
+   "img": "https://i.scdn.co/image/ab67616d00001e026a59b243734585624c3a503f",
+   "color": "#29385f"
+  },
+  "4SYJwmqAi3RP4714RIT4rH": {
+   "img": "https://i.scdn.co/image/ab67616d00001e029fc878d19ff377b37fc123f6",
+   "color": "#303f4a"
+  },
+  "1gjfZhLOZF74Of4W8QavqE": {
+   "img": "https://i.scdn.co/image/ab67616d00001e0213b3c6fe4164197616c5b9bb",
+   "color": "#3d3d3d"
+  },
   "4GpCWUYCFhE8ZelUvMsCob": {
    "img": "https://i.scdn.co/image/ab67616d00001e02c099f1559016068ab4eea55a",
    "color": "#794f3e"
+  },
+  "5gx5LNUTfAw24zHFV0tqjx": {
+   "img": "https://i.scdn.co/image/ab67616d00001e025c260ddd9462960877cec794",
+   "color": "#6c4f3b"
+  },
+  "4H3a8F1IpyTQZzIKOUyWjC": {
+   "img": "https://i.scdn.co/image/ab67616d00001e02e23d3d591f38db328734d333",
+   "color": "#95235e"
+  },
+  "0wAkuND1gazTh0n8W4hp14": {
+   "img": "https://i.scdn.co/image/ab67616d00001e024597e949b442375dee708da0",
+   "color": "#952349"
   },
   "4x4XiUFc4EjdRMPT2CXm6Z": {
    "img": "https://i.scdn.co/image/ab67616d00001e02279e8ff82895a9bc7cca955f",
@@ -243,10 +267,6 @@
   "0xgjuN0BZL8KZtOcM9qK6v": {
    "img": "https://i.scdn.co/image/ab67616d00001e023eb06c59087d9b14d2842990",
    "color": "#2a5a8e"
-  },
-  "5DCEcXUjlSt1NyQdZOxNgL": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02361b6ed01d653edc4db4e798",
-   "color": "#866431"
   }
  },
  "artists": {
