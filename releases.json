@@ -1,6 +1,6 @@
 {
 "checked": "2026-12-25",
-"following": 148,
+"following": 157,
 "missed": [],
 "releases": [
 {
@@ -185,6 +185,16 @@
 ]
 },
 {
+"id": "0lFMrLkbe90TMDxeq4zrz0",
+"t": "I Can't Sleep",
+"k": "Single",
+"n": 1,
+"d": "2026-12-03",
+"a": [
+"K.Flay"
+]
+},
+{
 "id": "657QYS7eiMWjekJW9KlkMo",
 "t": "Azul x Mala (Cover)",
 "k": "Single",
@@ -243,9 +253,27 @@
 "a": [
 "skyemane"
 ]
+},
+{
+"id": "0xgjuN0BZL8KZtOcM9qK6v",
+"t": "Really Sing Good",
+"k": "Single",
+"n": 1,
+"d": "2026-11-25",
+"a": [
+"Mallrat"
+]
 }
 ],
 "upcoming": [
+{
+"a": "Teddy Swims",
+"t": "UGLY",
+"k": "Album",
+"d": "2027-01-22",
+"src": "Consequence",
+"url": "https://consequence.net/upcoming-releases/"
+},
 {
 "a": "CHINCHILLA",
 "t": "I Swear I Don't Want To Be Sad",
