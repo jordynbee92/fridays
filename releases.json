@@ -1,42 +1,8 @@
 {
 "checked": "2026-12-25",
-"following": 468,
-"missed": [
-"simple.",
-"Love and Godspeed",
-"MotherFunkShip"
-],
+"following": 148,
+"missed": [],
 "releases": [
-{
-"id": "1mw1f9aeCUbUvjhTOM17H9",
-"t": "LEANING ON MYSELF (124 BPM)",
-"k": "Single",
-"n": 1,
-"d": "2026-12-25",
-"a": [
-"BabyJake"
-]
-},
-{
-"id": "4SYJwmqAi3RP4714RIT4rH",
-"t": "AK47",
-"k": "Single",
-"n": 1,
-"d": "2026-12-25",
-"a": [
-"Meek Mill"
-]
-},
-{
-"id": "1gjfZhLOZF74Of4W8QavqE",
-"t": "2026. July-November",
-"k": "Album",
-"n": 10,
-"d": "2026-12-25",
-"a": [
-"Two Feet"
-]
-},
 {
 "id": "4GpCWUYCFhE8ZelUvMsCob",
 "t": "A Thousand Miles",
@@ -54,9 +20,7 @@
 "n": 3,
 "d": "2026-12-23",
 "a": [
-"klyron",
-"skyemane",
-"nimphia"
+"skyemane"
 ]
 },
 {
@@ -66,58 +30,7 @@
 "n": 3,
 "d": "2026-12-23",
 "a": [
-"skyemane",
-"nimphia"
-]
-},
-{
-"id": "0wAkuND1gazTh0n8W4hp14",
-"t": "Follow Me (Zoey 101) x Motivation",
-"k": "EP",
-"n": 3,
-"d": "2026-12-23",
-"a": [
-"nimphia"
-]
-},
-{
-"id": "4x4XiUFc4EjdRMPT2CXm6Z",
-"t": "Don't Forget Where You Came From",
-"k": "Single",
-"n": 1,
-"d": "2026-12-18",
-"a": [
-"Imagine Dragons"
-]
-},
-{
-"id": "7ukxT6Tzvep08PrAp6HlGC",
-"t": "How You've Grown",
-"k": "Single",
-"n": 1,
-"d": "2026-12-18",
-"a": [
-"Taylor Bennett"
-]
-},
-{
-"id": "6ObyEEPZT9TrdiAuZZ7sAK",
-"t": "The Wilt to Live",
-"k": "Album",
-"n": 24,
-"d": "2026-12-18",
-"a": [
-"VOILÀ"
-]
-},
-{
-"id": "78m22c2DtZPPiELvsTdwvj",
-"t": "Last Song We Danced To",
-"k": "Single",
-"n": 1,
-"d": "2026-12-18",
-"a": [
-"Cheat Codes"
+"skyemane"
 ]
 },
 {
@@ -128,16 +41,6 @@
 "d": "2026-12-18",
 "a": [
 "David Guetta"
-]
-},
-{
-"id": "7fxhVj4tvjEE180UppMngu",
-"t": "How Do You Know",
-"k": "Single",
-"n": 3,
-"d": "2026-12-18",
-"a": [
-"IDER"
 ]
 },
 {
@@ -158,26 +61,6 @@
 "d": "2026-12-18",
 "a": [
 "South Arcade"
-]
-},
-{
-"id": "4OHUcjKEs9081ZovyPZ4PE",
-"t": "HUGE (124 BPM)",
-"k": "Single",
-"n": 1,
-"d": "2026-12-18",
-"a": [
-"BabyJake"
-]
-},
-{
-"id": "3J08m4fBwALn14BNbDc2JZ",
-"t": "My FiRST (with Wiz Khalifa)",
-"k": "Single",
-"n": 1,
-"d": "2026-12-17",
-"a": [
-"Wiz Khalifa"
 ]
 },
 {
@@ -207,29 +90,7 @@
 "n": 3,
 "d": "2026-12-14",
 "a": [
-"skyemane",
-"nimphia",
-"klyron"
-]
-},
-{
-"id": "71yEAOShPja99E20pOEReS",
-"t": "It's All On Me",
-"k": "Single",
-"n": 1,
-"d": "2026-12-11",
-"a": [
-"Joey Purp"
-]
-},
-{
-"id": "4m1WTE7Q8zlLNAJ63tX5zR",
-"t": "K Like A Russian",
-"k": "Single",
-"n": 1,
-"d": "2026-12-11",
-"a": [
-"Juice WRLD"
+"skyemane"
 ]
 },
 {
@@ -240,76 +101,6 @@
 "d": "2026-12-11",
 "a": [
 "mgk"
-]
-},
-{
-"id": "7fPJXxpk8w0M5XXv1t3cct",
-"t": "More Than a Moment",
-"k": "Single",
-"n": 1,
-"d": "2026-12-11",
-"a": [
-"Shoffy"
-]
-},
-{
-"id": "0dw1ul2o5jxtDMJtEGcDqn",
-"t": "Girl",
-"k": "Single",
-"n": 1,
-"d": "2026-12-11",
-"a": [
-"Tujamo"
-]
-},
-{
-"id": "0WSPc6pXJ6rgYMCySKHBqW",
-"t": "everything is a lot (still). [Deluxe]",
-"k": "Album",
-"n": 25,
-"d": "2026-12-11",
-"a": [
-"Wale"
-]
-},
-{
-"id": "0vjCjrezbR6MCymfzcs2pY",
-"t": "Fly Away Pt. 2 (feat. Summer Walker)",
-"k": "Single",
-"n": 1,
-"d": "2026-12-11",
-"a": [
-"Wale"
-]
-},
-{
-"id": "2UJ9Bh6ng8pQnDGZDtnA90",
-"t": "DIRTY BLONDE: CHEMICAL CUT",
-"k": "Album",
-"n": 17,
-"d": "2026-12-11",
-"a": [
-"Bebe Rexha"
-]
-},
-{
-"id": "1l9uZZkYQPM6HgzeKzadWm",
-"t": "Keep The Motion",
-"k": "Single",
-"n": 2,
-"d": "2026-12-11",
-"a": [
-"Black Caviar"
-]
-},
-{
-"id": "79ZJ0orSP1nFQosJf6G3fJ",
-"t": "Gangster Bxtch (feat. Sexyy Red & DaBaby)",
-"k": "Single",
-"n": 1,
-"d": "2026-12-11",
-"a": [
-"DaBaby"
 ]
 },
 {
@@ -339,27 +130,8 @@
 "n": 22,
 "d": "2026-12-11",
 "a": [
-"David Guetta"
-]
-},
-{
-"id": "0OATJt9YZzL5WhyNfz2SC0",
-"t": "Hold Me Up",
-"k": "Single",
-"n": 1,
-"d": "2026-12-10",
-"a": [
-"Neon Dreams"
-]
-},
-{
-"id": "7HtsTshiBconrhTZi4vt0I",
-"t": "Euphoria",
-"k": "EP",
-"n": 4,
-"d": "2026-12-10",
-"a": [
-"Dillon Francis"
+"David Guetta",
+"Nicki Minaj"
 ]
 },
 {
@@ -383,67 +155,6 @@
 ]
 },
 {
-"id": "6c4RHlXYk6hQCLGvZtJbaO",
-"t": "'99 Gemini",
-"k": "Single",
-"n": 1,
-"d": "2026-12-04",
-"a": [
-"GoldLink"
-]
-},
-{
-"id": "7dnMc4khkuhZsc5sE10iAZ",
-"t": "Waiting",
-"k": "Single",
-"n": 1,
-"d": "2026-12-04",
-"a": [
-"GRiZ"
-]
-},
-{
-"id": "0kD2rb64D3GxQmPEDs3den",
-"t": "Hell of a Year",
-"k": "Single",
-"n": 1,
-"d": "2026-12-04",
-"a": [
-"Jo Dee Messina"
-]
-},
-{
-"id": "72HWLg50GDyo1xEBYxYajK",
-"t": "Not Giving Up On Us",
-"k": "Single",
-"n": 1,
-"d": "2026-12-04",
-"a": [
-"Martin Garrix"
-]
-},
-{
-"id": "4Q29FT55SyoKOqbteaPYBc",
-"t": "Acid Pogo (ft. Sofiloud)",
-"k": "Single",
-"n": 1,
-"d": "2026-12-04",
-"a": [
-"Steve Aoki"
-]
-},
-{
-"id": "2qu3821iUtIOrgLsMajz7b",
-"t": "Let Me Love You x We Don't Talk Anymore",
-"k": "EP",
-"n": 3,
-"d": "2026-12-04",
-"a": [
-"nimphia",
-"klyron"
-]
-},
-{
 "id": "7u2puM5UcBisapXsAMG5jA",
 "t": "WOR$T GIRL IN AMERICA / wor$t man in america",
 "k": "Album",
@@ -460,7 +171,6 @@
 "n": 1,
 "d": "2026-12-03",
 "a": [
-"Alan Walker",
 "Khalid"
 ]
 },
@@ -475,27 +185,6 @@
 ]
 },
 {
-"id": "0KE9TmiVWG4elQQ3kGR4Ht",
-"t": "Let Me Love You x true story",
-"k": "EP",
-"n": 3,
-"d": "2026-12-03",
-"a": [
-"nimphia",
-"klyron"
-]
-},
-{
-"id": "0lFMrLkbe90TMDxeq4zrz0",
-"t": "I Can't Sleep",
-"k": "Single",
-"n": 1,
-"d": "2026-12-03",
-"a": [
-"K.Flay"
-]
-},
-{
 "id": "657QYS7eiMWjekJW9KlkMo",
 "t": "Azul x Mala (Cover)",
 "k": "Single",
@@ -506,103 +195,13 @@
 ]
 },
 {
-"id": "7CvF0fFOL2kIopXD2PzYeK",
-"t": "drywash",
+"id": "3jjSe2Mo38I6se08e3w4T3",
+"t": "What Was I Made For?",
 "k": "Single",
 "n": 1,
-"d": "2026-12-01",
+"d": "2026-12-02",
 "a": [
-"Felix Snow"
-]
-},
-{
-"id": "4VFDjhcPbfWHrVWnRDmyRY",
-"t": "Rise Again",
-"k": "Single",
-"n": 1,
-"d": "2026-11-30",
-"a": [
-"Felix Snow"
-]
-},
-{
-"id": "2KMn91kl3IQGxahn8koRGC",
-"t": "Love Yourself x We Don't Talk Anymore",
-"k": "EP",
-"n": 3,
-"d": "2026-11-30",
-"a": [
-"klyron"
-]
-},
-{
-"id": "61XzTZlE7ux75s26S2e9nE",
-"t": "Need To Feel Loved",
-"k": "Single",
-"n": 1,
-"d": "2026-11-27",
-"a": [
-"Tiësto"
-]
-},
-{
-"id": "3pvRxLHKdKSn6PQGtnGSct",
-"t": "Lemonade",
-"k": "Single",
-"n": 1,
-"d": "2026-11-27",
-"a": [
-"Cheat Codes"
-]
-},
-{
-"id": "28eMh2dWGLcX1YikLZNQ9x",
-"t": "Hell Yea (feat. Waxmaster)",
-"k": "Single",
-"n": 1,
-"d": "2026-11-27",
-"a": [
-"AFROJACK"
-]
-},
-{
-"id": "75lLY44up61BQbz1BGGTcJ",
-"t": "Let Me Go",
-"k": "EP",
-"n": 4,
-"d": "2026-11-27",
-"a": [
-"Felix Snow"
-]
-},
-{
-"id": "6tIb2oFOQS6uimJAfx1n9m",
-"t": "The Devil's Tax Return: Volume 1",
-"k": "EP",
-"n": 7,
-"d": "2026-11-27",
-"a": [
-"Galantis"
-]
-},
-{
-"id": "4AdVyv3ZW0hVJU6G7MYJCT",
-"t": "Air",
-"k": "Single",
-"n": 1,
-"d": "2026-11-27",
-"a": [
-"Surf Mesa"
-]
-},
-{
-"id": "4PFflqDCLWP0CPmXVsXZlk",
-"t": "Clay",
-"k": "Single",
-"n": 1,
-"d": "2026-11-27",
-"a": [
-"Taylor Bennett"
+"Enter Shikari"
 ]
 },
 {
@@ -626,16 +225,6 @@
 ]
 },
 {
-"id": "3rHKe3Nq57Mqaej9htPK9R",
-"t": "Freeway",
-"k": "Single",
-"n": 1,
-"d": "2026-11-27",
-"a": [
-"DJ Chose"
-]
-},
-{
 "id": "4o3zsEuW9l01g7ZsYJs2Hb",
 "t": "Evergreen Park",
 "k": "EP",
@@ -646,64 +235,17 @@
 ]
 },
 {
-"id": "0b8WNakSt03s7zinXwB5F5",
-"t": "This December",
-"k": "Single",
-"n": 1,
-"d": "2026-11-27",
-"a": [
-"Able Heart"
-]
-},
-{
 "id": "5q8VNyC6FB5HuHbwEjVyq9",
 "t": "Ain't In LA x Pumped Up Kicks",
 "k": "EP",
 "n": 3,
 "d": "2026-11-26",
 "a": [
-"klyron",
 "skyemane"
-]
-},
-{
-"id": "0P9kZbPwmSMxWVFPCR5dwB",
-"t": "Naked",
-"k": "Single",
-"n": 1,
-"d": "2026-11-25",
-"a": [
-"Keala Settle"
-]
-},
-{
-"id": "0xgjuN0BZL8KZtOcM9qK6v",
-"t": "Really Sing Good",
-"k": "Single",
-"n": 1,
-"d": "2026-11-25",
-"a": [
-"Mallrat"
 ]
 }
 ],
 "upcoming": [
-{
-"a": "Two Feet",
-"t": "2026. July-November",
-"k": "Album",
-"d": "2026-12-25",
-"src": "Spotify",
-"url": "https://open.spotify.com/album/1gjfZhLOZF74Of4W8QavqE"
-},
-{
-"a": "Teddy Swims",
-"t": "UGLY",
-"k": "Album",
-"d": "2027-01-22",
-"src": "Consequence",
-"url": "https://consequence.net/upcoming-releases/"
-},
 {
 "a": "CHINCHILLA",
 "t": "I Swear I Don't Want To Be Sad",
@@ -711,30 +253,6 @@
 "d": "2027-01-29",
 "src": "The Line of Best Fit",
 "url": "https://www.thelineofbestfit.com/news/chinchilla-readies-debut-album-i-swear-i-dont-want-to-be-sad-made-for-performing-live"
-},
-{
-"a": "Martin Garrix",
-"t": "MARTY",
-"k": "Album",
-"d": "2027-03-05",
-"src": "Consequence",
-"url": "https://consequence.net/upcoming-releases/"
-},
-{
-"a": "Bullet For My Valentine",
-"t": "Social Apocalypse",
-"k": "Album",
-"d": "2027-03-19",
-"src": "Consequence",
-"url": "https://consequence.net/upcoming-releases/"
-},
-{
-"a": "IDER",
-"t": "Looking Gorgeous, Expecting Everything",
-"k": "Album",
-"d": "2027-04-02",
-"src": "Spotify",
-"url": "https://open.spotify.com/album/1lNM87y8DbaEOtbeokhAxh"
 }
 ],
 "leavesOut": "remixes, alternate versions, live recordings, anniversary editions, holiday music, soundtrack and game songs, and re-releases with an added feature"

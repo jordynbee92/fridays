@@ -1,17 +1,5 @@
 {
  "releases": {
-  "1mw1f9aeCUbUvjhTOM17H9": {
-   "img": "https://i.scdn.co/image/ab67616d00001e026a59b243734585624c3a503f",
-   "color": "#29385f"
-  },
-  "4SYJwmqAi3RP4714RIT4rH": {
-   "img": "https://i.scdn.co/image/ab67616d00001e029fc878d19ff377b37fc123f6",
-   "color": "#303f4a"
-  },
-  "1gjfZhLOZF74Of4W8QavqE": {
-   "img": "https://i.scdn.co/image/ab67616d00001e0213b3c6fe4164197616c5b9bb",
-   "color": "#3d3d3d"
-  },
   "4GpCWUYCFhE8ZelUvMsCob": {
    "img": "https://i.scdn.co/image/ab67616d00001e02c099f1559016068ab4eea55a",
    "color": "#794f3e"
@@ -24,33 +12,9 @@
    "img": "https://i.scdn.co/image/ab67616d00001e02e23d3d591f38db328734d333",
    "color": "#95235e"
   },
-  "0wAkuND1gazTh0n8W4hp14": {
-   "img": "https://i.scdn.co/image/ab67616d00001e024597e949b442375dee708da0",
-   "color": "#952349"
-  },
-  "4x4XiUFc4EjdRMPT2CXm6Z": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02279e8ff82895a9bc7cca955f",
-   "color": "#3c3a40"
-  },
-  "7ukxT6Tzvep08PrAp6HlGC": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02444bc84d486dbb4c1bfd626a",
-   "color": "#851f20"
-  },
-  "6ObyEEPZT9TrdiAuZZ7sAK": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02a38f3332f2e623808e685e57",
-   "color": "#748038"
-  },
-  "78m22c2DtZPPiELvsTdwvj": {
-   "img": "https://i.scdn.co/image/ab67616d00001e0220913579e6825e3b9dd864c2",
-   "color": "#54273c"
-  },
   "5tT6Kizc91isLspJ4qH5Ql": {
    "img": "https://i.scdn.co/image/ab67616d00001e02af3e23d3699fcae97ee7095f",
    "color": "#7d513b"
-  },
-  "7fxhVj4tvjEE180UppMngu": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02cbeb22bdcdf4edaffb0290a7",
-   "color": "#6f6348"
   },
   "2kRVnaBmCt3meeP1l6PDpA": {
    "img": "https://i.scdn.co/image/ab67616d00001e0247fc218dc82e52fd49db24b2",
@@ -59,14 +23,6 @@
   "7ncyUGWEIQHIZV5exWzsb7": {
    "img": "https://i.scdn.co/image/ab67616d00001e02aa8341134caa8e66c104e7ca",
    "color": "#66181d"
-  },
-  "4OHUcjKEs9081ZovyPZ4PE": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02a4b14b5d25c7096a15b9163f",
-   "color": "#2b3a5e"
-  },
-  "3J08m4fBwALn14BNbDc2JZ": {
-   "img": "https://i.scdn.co/image/ab67616d00001e029a46caf66f1793dc1fc4aad4",
-   "color": "#84261f"
   },
   "26d69OWv7u4zAXva8m9F8R": {
    "img": "https://i.scdn.co/image/ab67616d00001e02de72584a3d98f4644e137022",
@@ -80,45 +36,9 @@
    "img": "https://i.scdn.co/image/ab67616d00001e02a433839680c5099265bfb9e5",
    "color": "#3d3d3d"
   },
-  "71yEAOShPja99E20pOEReS": {
-   "img": "https://i.scdn.co/image/ab67616d00001e029a900b350356c870d80274fb",
-   "color": "#237195"
-  },
-  "4m1WTE7Q8zlLNAJ63tX5zR": {
-   "img": "https://i.scdn.co/image/ab67616d00001e021ed26b8f13adf76bbceec63d",
-   "color": "#4f5169"
-  },
   "0wCcjQdmvk5gbOt6MCudKB": {
    "img": "https://i.scdn.co/image/ab67616d00001e02d82138c15db101cd80c41c21",
    "color": "#3d3d3d"
-  },
-  "7fPJXxpk8w0M5XXv1t3cct": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02ad7079c73462cbb3f5d4121c",
-   "color": "#686d4b"
-  },
-  "0dw1ul2o5jxtDMJtEGcDqn": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02d39735ab23e301fa6a1ee100",
-   "color": "#3d3d3d"
-  },
-  "0WSPc6pXJ6rgYMCySKHBqW": {
-   "img": "https://i.scdn.co/image/ab67616d00001e0291810eb75e63c791c277ece7",
-   "color": "#912235"
-  },
-  "0vjCjrezbR6MCymfzcs2pY": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02b9208ee057b69dfff1082341",
-   "color": "#912235"
-  },
-  "2UJ9Bh6ng8pQnDGZDtnA90": {
-   "img": "https://i.scdn.co/image/ab67616d00001e0275135ca76892ffceeeb267ad",
-   "color": "#3b413a"
-  },
-  "1l9uZZkYQPM6HgzeKzadWm": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02458a7b423ae8424f25de1eef",
-   "color": "#953923"
-  },
-  "79ZJ0orSP1nFQosJf6G3fJ": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02ddeea68fe7f9ad98a6854e97",
-   "color": "#8d2a2f"
   },
   "58SBQudzpxhKw5uUYYaPnP": {
    "img": "https://i.scdn.co/image/ab67616d00001e02c59482e3a2f481b5ea752829",
@@ -132,14 +52,6 @@
    "img": "https://i.scdn.co/image/ab67616d00001e02fe52c5c7016b0dd483e0cd8d",
    "color": "#957323"
   },
-  "0OATJt9YZzL5WhyNfz2SC0": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02e28c967e82961b93970cb3c9",
-   "color": "#634f17"
-  },
-  "7HtsTshiBconrhTZi4vt0I": {
-   "img": "https://i.scdn.co/image/ab67616d00001e028a9d577706765db9ef4c81d0",
-   "color": "#3e3780"
-  },
   "4qe0ToCw8ADudZsi9Q1cjx": {
    "img": "https://i.scdn.co/image/ab67616d00001e0243c19f515d514adc781c673a",
    "color": "#236895"
@@ -147,30 +59,6 @@
   "42aoHA0WkOfyNovdpy3HMs": {
    "img": "https://i.scdn.co/image/ab67616d00001e02f3dc8f827447a7a35cc20d09",
    "color": "#3c3c3e"
-  },
-  "6c4RHlXYk6hQCLGvZtJbaO": {
-   "img": "https://i.scdn.co/image/ab67616d00001e022b58419355029841f4dbbf8f",
-   "color": "#355083"
-  },
-  "7dnMc4khkuhZsc5sE10iAZ": {
-   "img": "https://i.scdn.co/image/ab67616d00001e024d49a3b5d1d05215a21dd1d0",
-   "color": "#726146"
-  },
-  "0kD2rb64D3GxQmPEDs3den": {
-   "img": "https://i.scdn.co/image/ab67616d00001e026240d1368a20e7ccd90081ad",
-   "color": "#8e502a"
-  },
-  "72HWLg50GDyo1xEBYxYajK": {
-   "img": "https://i.scdn.co/image/ab67616d00001e025a2521c1ea2e6f27690b6ee1",
-   "color": "#192f63"
-  },
-  "4Q29FT55SyoKOqbteaPYBc": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02f35e40e35253010840c015a9",
-   "color": "#6c5f4b"
-  },
-  "2qu3821iUtIOrgLsMajz7b": {
-   "img": "https://i.scdn.co/image/ab67616d00001e0298fc26feb34dc8a597b78e7d",
-   "color": "#744344"
   },
   "7u2puM5UcBisapXsAMG5jA": {
    "img": "https://i.scdn.co/image/ab67616d00001e02ae88eba898aaa0458dc2806b",
@@ -184,57 +72,13 @@
    "img": "https://i.scdn.co/image/ab67616d00001e02c5f2d49616fc9035a399d4b3",
    "color": "#8c2c21"
   },
-  "0KE9TmiVWG4elQQ3kGR4Ht": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02a87d85f33445113d8351191f",
-   "color": "#206b89"
-  },
-  "0lFMrLkbe90TMDxeq4zrz0": {
-   "img": "https://i.scdn.co/image/ab67616d00001e024724992a2180c41f5106b998",
-   "color": "#74446b"
-  },
   "657QYS7eiMWjekJW9KlkMo": {
    "img": "https://i.scdn.co/image/ab67616d00001e020b7e5049069c62c1b828c1bd",
    "color": "#473d34"
   },
-  "7CvF0fFOL2kIopXD2PzYeK": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02ebd7852cb2ad708dfbd868b3",
-   "color": "#5c5c5c"
-  },
-  "4VFDjhcPbfWHrVWnRDmyRY": {
-   "img": "https://i.scdn.co/image/ab67616d00001e028f2e6c031278c02bdce855f6",
-   "color": "#5c5c5c"
-  },
-  "2KMn91kl3IQGxahn8koRGC": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02b770759c1b864e071211cf83",
-   "color": "#3d5823"
-  },
-  "61XzTZlE7ux75s26S2e9nE": {
-   "img": "https://i.scdn.co/image/ab67616d00001e028c578bfcd9221bf0b9e6c36b",
-   "color": "#954c23"
-  },
-  "3pvRxLHKdKSn6PQGtnGSct": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02f64cd1755cc90b337c3a5073",
-   "color": "#956a23"
-  },
-  "28eMh2dWGLcX1YikLZNQ9x": {
-   "img": "https://i.scdn.co/image/ab67616d00001e025ad041568fbaeb937eff6026",
-   "color": "#6d4b4b"
-  },
-  "75lLY44up61BQbz1BGGTcJ": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02c08cd93faaac9ea2d976be16",
-   "color": "#171763"
-  },
-  "6tIb2oFOQS6uimJAfx1n9m": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02e7816b40f7679c19b2602c2a",
-   "color": "#6e624a"
-  },
-  "4AdVyv3ZW0hVJU6G7MYJCT": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02e2b32d40eebe78cf2acceb15",
-   "color": "#726546"
-  },
-  "4PFflqDCLWP0CPmXVsXZlk": {
-   "img": "https://i.scdn.co/image/ab67616d00001e029199953e795807068d699f39",
-   "color": "#203a5b"
+  "3jjSe2Mo38I6se08e3w4T3": {
+   "img": "https://i.scdn.co/image/ab67616d00001e02868b338495fdab4e2460e4ee",
+   "color": "#626c4b"
   },
   "3sdEIHxdYesbRynooCf42u": {
    "img": "https://i.scdn.co/image/ab67616d00001e0219227481996e6a7063527d0f",
@@ -244,29 +88,13 @@
    "img": "https://i.scdn.co/image/ab67616d00001e02cd62cad2a9a286342368b623",
    "color": "#3d3d3d"
   },
-  "3rHKe3Nq57Mqaej9htPK9R": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02820198bdc50a96c4e968838c",
-   "color": "#68554f"
-  },
   "4o3zsEuW9l01g7ZsYJs2Hb": {
    "img": "https://i.scdn.co/image/ab67616d00001e021bf4cf1b3805db386327e3d7",
    "color": "#3d3d3d"
   },
-  "0b8WNakSt03s7zinXwB5F5": {
-   "img": "https://i.scdn.co/image/ab67616d00001e02fe3aa36b8a240df51cccf817",
-   "color": "#1a1969"
-  },
   "5q8VNyC6FB5HuHbwEjVyq9": {
    "img": "https://i.scdn.co/image/ab67616d00001e02a2e1350216f0b00aab2090b7",
    "color": "#675a50"
-  },
-  "0P9kZbPwmSMxWVFPCR5dwB": {
-   "img": "https://i.scdn.co/image/ab67616d00001e021755d3697f49f35adff80f43",
-   "color": "#745644"
-  },
-  "0xgjuN0BZL8KZtOcM9qK6v": {
-   "img": "https://i.scdn.co/image/ab67616d00001e023eb06c59087d9b14d2842990",
-   "color": "#2a5a8e"
   }
  },
  "artists": {
