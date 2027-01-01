@@ -1,7 +1,7 @@
 {
-"checked": "2026-12-31",
-"through": "2027-12-31",
-"area": "Little Rock area",
+"checked": "2027-01-01",
+"through": "2028-01-01",
+"area": "Little Rock and Memphis areas",
 "shows": [
 {
 "id": "2027-02-20-trey-songz-saracen",
@@ -13,6 +13,34 @@
 "c": "Pine Bluff",
 "time": "20:00",
 "url": "https://www.ticketmaster.com/trey-songz-pine-bluff-arkansas-02-20-2027/event/1B00657BE987975C"
+},
+{
+"id": "2027-02-26-leslie-odom-jr-heindl-center-for-performing-arts",
+"d": "2027-02-26",
+"a": [
+"Leslie Odom Jr."
+],
+"v": "Heindl Center for Performing Arts",
+"c": "Senatobia",
+"time": "19:30",
+"url": "https://open.spotify.com/concert/4jPxKO2cs5JDxA5hKjff57",
+"area": "Memphis"
+},
+{
+"id": "2027-04-02-taylor-acorn-satellite-music-hall",
+"d": "2027-04-02",
+"a": [
+"Taylor Acorn"
+],
+"with": [
+"Mayday Parade",
+"Arm's Length"
+],
+"v": "Satellite Music Hall",
+"c": "Memphis",
+"time": "19:00",
+"url": "https://open.spotify.com/concert/5HNfUangDpQmy7faFSEGRA",
+"area": "Memphis"
 }
 ]
 }
