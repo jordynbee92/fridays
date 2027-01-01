@@ -135,6 +135,7 @@ function soonCard(u) {
   a.append(picture(art.artists[u.a], u.t, 'm').box, el('b', '', u.t), el('span', '', u.a), el('span', 'out', `${fmt(day(u.d))}, ${n === 1 ? 'tomorrow' : `in ${n} days`}`), el('span', '', `${u.k}, from ${u.src}`));
   c.append(a); return c;
 }
+const AREAS = ['Little Rock', 'Memphis'], areaOf = s => s.area || 'Little Rock'; // shows.json names the area only when it isn't Little Rock
 function gig(s) {
   const li = el('li', 'gig'), t = el('time'), w = el('div'), d = day(s.d); t.dateTime = s.d;
   t.append(fmt(d, { month: 'short' }), el('b', '', d.getDate()));
@@ -174,9 +175,12 @@ function home(D, S) {
   out.push(upcoming.length ? shelf('Coming soon', upcoming.map(soonCard), 'Singles are often announced only days ahead, so expect more than this.', 'soon')
     : Object.assign(shelf('Coming soon', [], 'Nothing is announced yet.'), { id: 'soon' }));
   if (S) {
-    const s = el('section', 'shelf'), near = shows.filter(x => !x.far), far = shows.filter(x => x.far); s.id = 'shows'; s.append(el('h2', '', 'Shows near Little Rock'));
+    const s = el('section', 'shelf'), far = shows.filter(x => x.far); s.id = 'shows';
     const ul = x => { const u = el('ul', 'gigs'); u.append(...x.map(gig)); return u; };
-    s.append(near.length ? ul(near) : el('p', 'note', 'None of the artists you follow have a show announced here yet.'));
+    for (const place of AREAS) {
+      const near = shows.filter(x => !x.far && areaOf(x) === place);
+      s.append(el('h2', '', `Shows near ${place}`), near.length ? ul(near) : el('p', 'note', 'None of the artists you follow have a show announced here yet.'));
+    }
     if (far.length) s.append(el('h2', '', 'A longer drive in Arkansas'), ul(far));
     out.push(s);
   }
@@ -220,7 +224,10 @@ function show(r) {
   $('now-link').href = 'https://open.spotify.com/album/' + encodeURIComponent(r.id);
   const more = all.filter(x => x !== r && x.a.some(a => r.a.includes(a))), g = shows.filter(s => s.a.some(a => r.a.includes(a))), m = $('more'); m.replaceChildren();
   if (more.length) m.append(el('h3', '', 'Also new this month'), ...more.map(row));
-  if (g.length) { const u = el('ul', 'gigs'); u.append(...g.map(gig)); m.append(el('h3', '', 'Near Little Rock'), u); }
+  for (const place of AREAS) {
+    const here = g.filter(s => areaOf(s) === place); if (!here.length) continue;
+    const u = el('ul', 'gigs'); u.append(...here.map(gig)); m.append(el('h3', '', `Near ${place}`), u);
+  }
   if (!playing && current !== r) load(r, false); else paint();
   if (matchMedia('(max-width:820px)').matches) $('shut').focus({ preventScroll: true });
 }
